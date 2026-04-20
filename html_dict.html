@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dicionário HTML — Dobby</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-brand">
+      <div class="brand-title">
+        ✦ Dobby ✦
+      </div>
+      <span class="header-subtitle">Elfo Doméstico &amp; Dev em Construção</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html#sobre">Sobre Mim</a></li>
+        <li><a href="index.html#interesses">Interesses</a></li>
+        <li><a href="index.html#disciplinas">Disciplinas</a></li>
+        <li><a href="index.html#projetos">Projetos</a></li>
+        <li><a href="html_dict.html" class="dict-link">📖 Dicionário HTML</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dict-wrapper">
+    <div class="dict-intro">
+      <h1>📖 Dicionário de Elementos HTML</h1>
+      <p>
+        Este dicionário reúne todas as tags HTML utilizadas na construção das páginas
+        <strong>index.html</strong> e <strong>html_dict.html</strong> deste projeto.
+        Para cada elemento, são apresentados: a tag, sua categoria semântica e uma
+        descrição de sua finalidade. Referência: <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element" target="_blank">MDN Web Docs</a>.
+      </p>
+    </div>
+
+    <table class="dict-table">
+      <caption>✦ Tags HTML utilizadas no projeto — Organizado por categoria ✦</caption>
+      <thead>
+        <tr>
+          <th>Tag</th>
+          <th>Categoria</th>
+          <th>Descrição</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr class="group-header"><td colspan="3">Estrutura do Documento</td></tr>
+        <tr>
+          <td class="tag-cell">&lt;!DOCTYPE html&gt;</td>
+          <td><span class="cat-badge cat-estrutura">Estrutura</span></td>
+          <td>Declaração que informa ao navegador a versão do HTML utilizada no documento.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;html&gt;</td>
+          <td><span class="cat-badge cat-estrutura">Estrutura</span></td>
+          <td>Elemento raiz de toda página HTML.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;head&gt;</td>
+          <td><span class="cat-badge cat-estrutura">Estrutura</span></td>
+          <td>Contém metadados da página, links para CSS e título.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;body&gt;</td>
+          <td><span class="cat-badge cat-estrutura">Estrutura</span></td>
+          <td>Define o corpo da página, todo o conteúdo visível ao usuário.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;div&gt;</td>
+          <td><span class="cat-badge cat-estrutura">Estrutura</span></td>
+          <td>Elemento genérico usado para agrupar outros elementos para layout.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;span&gt;</td>
+          <td><span class="cat-badge cat-estrutura">Estrutura</span></td>
+          <td>Elemento de linha genérico, utilizado para aplicar estilos em trechos de texto.</td>
+        </tr>
+
+        <tr class="group-header"><td colspan="3">Elementos Semânticos</td></tr>
+        <tr>
+          <td class="tag-cell">&lt;header&gt;</td>
+          <td><span class="cat-badge cat-semantico">Semântico</span></td>
+          <td>Define o cabeçalho de uma página ou seção.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;nav&gt;</td>
+          <td><span class="cat-badge cat-semantico">Semântico</span></td>
+          <td>Agrupa links de navegação principais do site.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;main&gt;</td>
+          <td><span class="cat-badge cat-semantico">Semântico</span></td>
+          <td>Representa o conteúdo principal e único da página.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;aside&gt;</td>
+          <td><span class="cat-badge cat-semantico">Semântico</span></td>
+          <td>Define conteúdo relacionado, como barras laterais com informações do perfil.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;section&gt;</td>
+          <td><span class="cat-badge cat-semantico">Semântico</span></td>
+          <td>Representa uma seção temática do documento.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;footer&gt;</td>
+          <td><span class="cat-badge cat-semantico">Semântico</span></td>
+          <td>Define o rodapé da página. Geralmente contém informações de contato.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;address&gt;</td>
+          <td><span class="cat-badge cat-semantico">Semântico</span></td>
+          <td>Fornece informações de contato para o autor do documento.</td>
+        </tr>
+
+        <tr class="group-header"><td colspan="3">Texto e Tipografia</td></tr>
+        <tr>
+          <td class="tag-cell">&lt;h1&gt; – &lt;h3&gt;</td>
+          <td><span class="cat-badge cat-texto">Texto</span></td>
+          <td>Títulos hierárquicos. O &lt;h1&gt; é o mais importante.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;p&gt;</td>
+          <td><span class="cat-badge cat-texto">Texto</span></td>
+          <td>Define um parágrafo de texto.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;strong&gt;</td>
+          <td><span class="cat-badge cat-texto">Texto</span></td>
+          <td>Indica importância semântica do texto (exibido em negrito).</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;em&gt;</td>
+          <td><span class="cat-badge cat-texto">Texto</span></td>
+          <td>Marca ênfase em um trecho de texto (exibido em itálico).</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;code&gt;</td>
+          <td><span class="cat-badge cat-texto">Texto</span></td>
+          <td>Representa um trecho de código computacional.</td>
+        </tr>
+
+        <tr class="group-header"><td colspan="3">Listas</td></tr>
+        <tr>
+          <td class="tag-cell">&lt;ul&gt;</td>
+          <td><span class="cat-badge cat-lista">Lista</span></td>
+          <td>Define uma lista não ordenada (com marcadores).</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;li&gt;</td>
+          <td><span class="cat-badge cat-lista">Lista</span></td>
+          <td>Representa um item dentro de uma lista.</td>
+        </tr>
+
+        <tr class="group-header"><td colspan="3">Links e Mídias</td></tr>
+        <tr>
+          <td class="tag-cell">&lt;a&gt;</td>
+          <td><span class="cat-badge cat-link">Link</span></td>
+          <td>Cria um link para outra página ou recurso.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;img&gt;</td>
+          <td><span class="cat-badge cat-link">Mídia</span></td>
+          <td>Incorpora uma imagem no documento HTML.</td>
+        </tr>
+
+        <tr class="group-header"><td colspan="3">Tabelas</td></tr>
+        <tr>
+          <td class="tag-cell">&lt;table&gt;</td>
+          <td><span class="cat-badge cat-tabela">Tabela</span></td>
+          <td>Define uma tabela HTML para exibir dados.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;caption&gt;</td>
+          <td><span class="cat-badge cat-tabela">Tabela</span></td>
+          <td>Define o título de uma tabela.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;thead&gt;</td>
+          <td><span class="cat-badge cat-tabela">Tabela</span></td>
+          <td>Agrupa as linhas de cabeçalho da tabela.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;tbody&gt;</td>
+          <td><span class="cat-badge cat-tabela">Tabela</span></td>
+          <td>Agrupa as linhas do corpo principal da tabela.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;tr&gt;</td>
+          <td><span class="cat-badge cat-tabela">Tabela</span></td>
+          <td>Define uma linha dentro de uma tabela.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;th&gt;</td>
+          <td><span class="cat-badge cat-tabela">Tabela</span></td>
+          <td>Define uma célula de cabeçalho na tabela.</td>
+        </tr>
+        <tr>
+          <td class="tag-cell">&lt;td&gt;</td>
+          <td><span class="cat-badge cat-tabela">Tabela</span></td>
+          <td>Define uma célula de dados padrão na tabela.</td>
+        </tr>
+
+      </tbody>
+    </table>
+
+    <p class="dict-footer-note">
+      <a href="index.html">Voltar para a página principal</a>
+    </p>
+  </div>
+
+  <footer>
+    <address>
+      <div class="footer-column">
+        <h3>📬 Contato</h3>
+        <p><a href="mailto:dobby@elf.ufsc.br">dobby@elf.ufsc.br</a></p>
+      </div>
+    </address>
+    <p class="footer-bottom">
+      Feito com HTML &amp; CSS · INE5646 Programação para Web · UFSC 2025
+    </p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,405 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* Reset Básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Lora', Georgia, serif;
+  background-color: #0d1b2a; /* Fundo azul escuro */
+  color: #2c1a0e;
+}
+
+/* Cabeçalho e Navegação */
+header {
+  background-color: #0d1b2a;
+  border-bottom: 2px solid #b8860b;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Ajuda no responsivo simples */
+}
+
+.header-brand {
+  color: #d4a017;
+}
+
+.brand-title {
+  font-family: 'Cinzel Decorative', cursive;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.header-subtitle {
+  color: #f5e9c8;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: #f5e9c8;
+  text-decoration: none;
+  padding: 5px 10px;
+  font-size: 0.9rem;
+}
+
+nav a:hover {
+  color: #d4a017;
+  text-decoration: underline;
+}
+
+/*  Layout Principal */
+.page-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 80vh;
+}
+
+/* Barra Lateral (Aside) */
+aside {
+  width: 280px;
+  background-color: #1a0a00;
+  border-right: 1px solid #b8860b;
+  padding: 30px 20px;
+  color: #f5e9c8;
+}
+
+.profile-photo {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 15px auto;
+  border: 3px solid #b8860b;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #000;
+}
+
+.profile-photo img {
+  width: 100%;
+  height: auto;
+}
+
+.profile-info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-name {
+  font-family: 'Cinzel Decorative', cursive;
+  color: #d4a017;
+  font-size: 1.5rem;
+}
+
+.profile-title {
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.sidebar-section {
+  border-top: 1px solid #b8860b;
+  padding-top: 15px;
+  margin-bottom: 15px;
+}
+
+.sidebar-section h3 {
+  font-family: 'Cinzel Decorative', cursive;
+  color: #b8860b;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.sidebar-link {
+  color: #d4a017;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.sidebar-link:hover {
+  text-decoration: underline;
+}
+
+.sidebar-subtext {
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-top: 5px;
+}
+
+.sidebar-section ul {
+  list-style: none;
+}
+
+.sidebar-section ul li {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.badge {
+  background-color: #2c1a0e;
+  border: 1px solid #b8860b;
+  color: #d4a017;
+  font-size: 0.8rem;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+
+/* Conteúdo Principal */
+main {
+  flex: 1; /* Ocupa o restante do espaço */
+  padding: 40px;
+}
+
+section {
+  background-color: #f5e9c8; /* Cor de pergaminho sólido */
+  border: 1px solid #b8860b;
+  border-radius: 5px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+section h2 {
+  font-family: 'Cinzel Decorative', cursive;
+  color: #8b0000;
+  border-bottom: 1px solid #b8860b;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+section p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+/*  Interesses  */
+.interests-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.interest-card {
+  background-color: #e8d5a3;
+  border: 1px solid #b8860b;
+  border-radius: 5px;
+  padding: 15px;
+  text-align: center;
+  width: 150px;
+  flex-grow: 1;
+}
+
+.interest-card .emoji {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/*  Tabelas (Disciplinas) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #2c1a0e;
+  color: #d4a017;
+  font-family: 'Cinzel Decorative', cursive;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e8d5a3;
+}
+
+.grade {
+  background-color: #1a5c2a;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.grade-avg {
+  background-color: #b8860b;
+  color: black;
+}
+
+/* --- Projetos --- */
+.projects-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.project-card {
+  background-color: #e8d5a3;
+  border: 1px solid #b8860b;
+  padding: 20px;
+  text-decoration: none;
+  color: #2c1a0e;
+  border-radius: 5px;
+  width: calc(50% - 15px); /* Dois por linha em telas grandes */
+  min-width: 250px;
+  flex-grow: 1;
+}
+
+.project-card h3 {
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 0.9rem;
+}
+
+.project-lang {
+  display: inline-block;
+  background-color: #2c1a0e;
+  color: #b8860b;
+  padding: 3px 8px;
+  font-size: 0.8rem;
+  border-radius: 3px;
+  margin-top: 10px;
+}
+
+/* Rodapé */
+footer {
+  background-color: #080e16;
+  border-top: 2px solid #b8860b;
+  padding: 30px;
+  color: #f5e9c8;
+}
+
+footer address {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  font-style: normal;
+}
+
+.footer-column h3 {
+  color: #b8860b;
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #f5e9c8;
+  text-decoration: none;
+  line-height: 1.8;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #b8860b;
+  padding-top: 15px;
+  font-size: 0.8rem;
+}
+
+/* 
+html_dict.html
+*/
+
+.dict-wrapper {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.dict-intro {
+  background-color: #f5e9c8;
+  border: 1px solid #b8860b;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.dict-intro h1 {
+  font-family: 'Cinzel Decorative', cursive;
+  color: #8b0000;
+  margin-bottom: 10px;
+}
+
+.dict-table {
+  background-color: #f5e9c8;
+  border: 1px solid #b8860b;
+  border-radius: 5px;
+}
+
+.dict-table caption {
+  background-color: #2c1a0e;
+  color: #d4a017;
+  padding: 10px;
+  font-family: 'Cinzel Decorative', cursive;
+}
+
+.tag-cell {
+  font-family: monospace;
+  font-weight: bold;
+  color: #8b0000;
+}
+
+.cat-badge {
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.cat-estrutura { background-color: #e6e6fa; color: #4a0e8f; }
+.cat-semantico { background-color: #e8f5e9; color: #1a5c2a; }
+.cat-texto { background-color: #ffebee; color: #8b0000; }
+.cat-lista { background-color: #fff8e1; color: #b8860b; }
+.cat-link { background-color: #e3f2fd; color: #0d47a1; }
+.cat-tabela { background-color: #efebe9; color: #3e2723; }
+
+.group-header td {
+  background-color: #e8d5a3;
+  color: #b8860b;
+  font-family: 'Cinzel Decorative', cursive;
+  font-weight: bold;
+  text-align: center;
+}
+
+.dict-footer-note {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.dict-footer-note a {
+  color: #d4a017;
+  text-decoration: none;
+}
+
+/*  Responsividade */
+@media (max-width: 768px) {
+  .page-wrapper {
+    flex-direction: column;
+  }
+  aside {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #b8860b;
+  }
+  .project-card {
+    width: 100%;
+  }
+}
